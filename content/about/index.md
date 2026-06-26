@@ -8,6 +8,14 @@ private: true
 
 Beboerforeningen dækker gaderne Kærsangervej, Løvsangervej, Rørsangervej og Skovsangervej i 8300 Odder. CVR nr. 28491441. Medlemsskab er obligatorisk for alle boligejere i foreningen. Kontingentet faststættes ved generalforsamlingen.
 
+## Bankoplysninger
+
+Foreningen har konto i Jyske Bank. Regnr. 7250, kontonummer 0004146837.
+
+## Kontingent
+
+Kontingentet er for tiden kr. 1500, som opkræves ultimo december for det følgende år (januar–december).
+
 ## Bestyrelsen
 
 Vi forsøger at sammensætte bestyrelsen i videst muligt omfang så alle veje i foreningen er repræsenteret.
