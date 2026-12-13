@@ -1,0 +1,21 @@
+services:
+  dev:
+    build:
+      context: .
+      target: dev
+    ports:
+      - "1313:1313"
+    volumes:
+      - .:/src
+      - hugo-cache:/cache/hugo
+
+  build:
+    build:
+      context: .
+      target: build
+    volumes:
+      - .:/src
+      - hugo-cache:/cache/hugo
+
+volumes:
+  hugo-cache:
